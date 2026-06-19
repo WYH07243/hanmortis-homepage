@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HanMortis - AI/ML 技术探索者，专注 RAG 检索增强生成与多智能体系统">
+    <title>HanMortis | AI/ML 技术探索者</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 背景粒子层 -->
+    <div class="bg-particles" id="bgParticles"></div>
+
+    <!-- ==================== 导航栏 ==================== -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">HM</a>
+        <div class="nav-links">
+            <a href="#about">关于</a>
+            <a href="#skills">技能</a>
+            <a href="#projects">项目</a>
+            <a href="#contact">联系</a>
+        </div>
+    </nav>
+
+    <!-- ==================== Hero 区 ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-placeholder">HM</div>
+            </div>
+            <h1 class="hero-name">HanMortis</h1>
+            <div class="hero-subtitle">
+                <span id="typewriter"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-desc">
+                探索大模型应用边界，专注 RAG 检索增强生成与多智能体协作系统
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">查看项目</a>
+                <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+            </div>
+            <!-- 滚动提示箭头 -->
+            <div class="scroll-hint">
+                <span class="scroll-arrow"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 关于我 ==================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content fade-in">
+                <p>
+                    一名专注于 <strong>大模型应用开发</strong> 的技术实践者，致力于将前沿 AI 技术转化为可落地的工程方案。当前主要研究方向包括 RAG 检索增强生成、多智能体协作框架以及生产级 LLM 应用部署。
+                </p>
+                <p>
+                    从文档向量化到知识库搭建，从单 Agent 任务到 CrewAI 多智能体编排，在实践中持续探索 AI 原生应用的最佳架构模式。
+                </p>
+                <div class="tags">
+                    <span class="tag">LLM 应用开发</span>
+                    <span class="tag">RAG 系统</span>
+                    <span class="tag">Multi-Agent</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 技能栈 ==================== -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <h2 class="section-title">技能栈</h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>核心开发语言，熟练运用标准库及主流 AI/ML 框架</p>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🔍</div>
+                    <h3>RAG</h3>
+                    <p>检索增强生成全流程：文档切割、向量嵌入、混合检索、重排序</p>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">⛓️</div>
+                    <h3>LangChain</h3>
+                    <p>基于 LangChain 构建文档问答、工具调用与 Agent 工作流</p>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🤖</div>
+                    <h3>Agent / CrewAI</h3>
+                    <p>多智能体协作编排：角色定义、任务链、记忆共享</p>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>向量数据库</h3>
+                    <p>Qdrant / Chroma / Faiss 等向量存储与语义检索</p>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">🧠</div>
+                    <h3>LLM API</h3>
+                    <p>OpenAI / 通义千问 / ChatGLM 等多模型接入与调优</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 项目展示 ==================== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <div class="projects-grid">
+                <!-- 项目1 -->
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">⚡</div>
+                        <h3>RAG + 多智能体系统</h3>
+                    </div>
+                    <p class="project-desc">
+                        纯 Python 实现零依赖 RAG 系统，集成 TF-IDF 向量嵌入、余弦相似度检索与多智能体协作（研究员 + 技术撰写者），支持 OpenAI API 增强模式。
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span><span>RAG</span><span>TF-IDF</span><span>Agent</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">了解详情</a>
+                        <a href="#" class="btn btn-sm btn-outline">源码</a>
+                    </div>
+                </div>
+                <!-- 项目2 -->
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <div class="project-icon">📝</div>
+                        <h3>RAG / Agent 实战学习笔记</h3>
+                    </div>
+                    <p class="project-desc">
+                        基于大模型应用开发课程的深度整理，涵盖 RAG 基础（向量嵌入/文档切割）、AssistantGPT 完整系统、CrewAI 多 Agent 协作及生产级平台部署。
+                    </p>
+                    <div class="project-tags">
+                        <span>RAG</span><span>LLM</span><span>CrewAI</span><span>Gradio</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-sm btn-primary">阅读笔记</a>
+                        <a href="#" class="btn btn-sm btn-outline">源码</a>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- ==================== 联系方式 ==================== -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-content fade-in">
+                <p class="contact-text">
+                    如果你对 RAG / Agent 技术感兴趣，或想交流合作，欢迎随时联系。
+                </p>
+                <div class="contact-links">
+                    <a href="https://github.com" target="_blank" class="contact-item">
+                        <span class="contact-icon">
+                            <!-- GitHub SVG -->
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                        </span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:contact@hanmortis.top" class="contact-item">
+                        <span class="contact-icon">
+                            <!-- Email SVG -->
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="M22 4L12 13L2 4"/>
+                            </svg>
+                        </span>
+                        <span>contact@hanmortis.top</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 HanMortis. Built with ❤️ for AI & Code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
